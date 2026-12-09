@@ -18,8 +18,3 @@ Plain static site: no build step. Netlify publishes the repo root.
 ## How ordering works
 Customers add items, pick sides, then tap **Text my order** — it opens a text to the kitchen with the full order, total, name and pickup time. Payment is ahead (202-459-1699) or at pickup.
 
-## Photo credits
-- `images/whiting.jpg` — Unsplash photo-1719459341702 (Unsplash License)
-- `images/fish-fries.jpg` — Winston Tjia on Unsplash (Unsplash License)
-- Other food photos from All In The Kitchen's own flyer artwork.
-Replace with photos of her actual plates when available.

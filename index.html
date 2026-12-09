@@ -10,10 +10,10 @@
 <meta property="og:type" content="restaurant">
 <meta property="og:title" content="All In The Kitchen | Fish, Chicken & Wings">
 <meta property="og:description" content="Fried fish, chicken and wing dinners. Made fresh, served hot. Pickup in Northeast DC.">
-<meta property="og:image" content="images/fish-dinner.jpg">
+<meta property="og:image" content="images/whiting.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Restaurant","name":"All In The Kitchen","servesCuisine":["Soul food","Seafood","Fried chicken"],"priceRange":"$","telephone":"+1-202-459-1699","image":"images/fish-dinner.jpg","address":{"@type":"PostalAddress","streetAddress":"2000 5th St NE","addressLocality":"Washington","addressRegion":"DC","addressCountry":"US"},"hasMenu":"#menu"}
+{"@context":"https://schema.org","@type":"Restaurant","name":"All In The Kitchen","servesCuisine":["Soul food","Seafood","Fried chicken","Turkey wings"],"priceRange":"$","telephone":"+1-202-459-1699","image":"images/whiting.jpg","address":{"@type":"PostalAddress","streetAddress":"2000 5th St NE","addressLocality":"Washington","addressRegion":"DC","addressCountry":"US"},"hasMenu":"#menu"}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -173,6 +173,13 @@ section{padding:110px 0;position:relative}
 .drinkrow button b{display:block;font-family:var(--display);font-weight:400;font-size:1.6rem;color:var(--gold)}
 .drinkrow button:hover{border-color:var(--green2);transform:translateY(-2px);background:rgba(108,203,67,.08)}
 
+/* Turkey wings feature */
+.tw{margin-top:30px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;padding:30px 32px;border-radius:28px;
+  background:radial-gradient(circle at 90% 20%,rgba(244,182,63,.25),transparent 50%),linear-gradient(120deg,#3b1a5a,#1b1220 70%);border:1px solid rgba(138,79,196,.5)}
+.tw h4{margin:8px 0 6px;font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:2.4rem;letter-spacing:.02em;line-height:1}
+.tw p{margin:0;color:#d6cde0;max-width:52ch}
+.tw-r{display:flex;align-items:center;gap:18px}
+.badge.new{display:inline-block;background:var(--gold);color:#1a1000;font-size:.7rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
 /* Band */
 .band{padding:120px 0;text-align:center;background:radial-gradient(ellipse at center,rgba(91,42,134,.45),transparent 70%),var(--ink);overflow:hidden}
 .band p{margin:0;font-family:var(--display);text-transform:uppercase;font-size:clamp(2.6rem,8vw,6.4rem);line-height:.95}
@@ -279,10 +286,10 @@ dialog::backdrop{background:rgba(0,0,0,.65);backdrop-filter:blur(4px)}
   <div class="glow a"></div><div class="glow b"></div><div class="glow c"></div>
   <div class="wrap">
     <div>
-      <p class="eyebrow">Northeast DC · Fish · Chicken · Wings</p>
+      <p class="eyebrow">Northeast DC · Whiting · Chicken · Turkey wings</p>
       <h1><span class="l1">All In The</span><span class="l2">Kitchen</span></h1>
       <div class="love"><span></span><i>Made with love</i><span></span></div>
-      <p class="lead">Golden fried fish and chicken, <b>fried to order</b> and plated with real soul food sides. The best plate in Northeast DC.</p>
+      <p class="lead">Golden fried whiting and chicken, <b>fried to order</b> and plated with real soul food sides. The best plate in Northeast DC.</p>
       <div class="ctas">
         <a class="btn primary" href="#menu">Order now →</a>
         <a class="btn outline" href="#catering">Book catering</a>
@@ -299,14 +306,14 @@ dialog::backdrop{background:rgba(0,0,0,.65);backdrop-filter:blur(4px)}
           <div class="disc"></div>
           <svg class="ring" viewBox="0 0 300 300"><defs><path id="circ" d="M150,150 m-138,0 a138,138 0 1,1 276,0 a138,138 0 1,1 -276,0"/></defs>
             <text><textPath href="#circ">Made fresh ✦ Served hot ✦ Made with love ✦ Northeast DC ✦</textPath></text></svg>
-          <div class="food"><img src="images/fish-dinner.jpg" alt=""></div>
+          <div class="food"><img src="images/whiting.jpg" alt=""></div>
           <div class="steam"><i></i><i></i><i></i></div>
         </div>
         <div class="plate small">
           <div class="disc"></div>
           <div class="food"><img src="images/chicken-dinner.jpg" alt=""></div>
         </div>
-        <div class="tagf t1"><small>Fish dinner</small><b>$22</b></div>
+        <div class="tagf t1"><small>Whiting dinner</small><b>$22</b></div>
         <div class="tagf t2"><small>Fried to order</small><b>Hot & fresh</b></div>
       </div>
     </div>
@@ -318,7 +325,7 @@ dialog::backdrop{background:rgba(0,0,0,.65);backdrop-filter:blur(4px)}
 <section>
   <div class="wrap">
     <div class="why">
-      <div class="f rv"><div class="num">01</div><h3>Fried to order</h3><p>Nothing sits under a heat lamp. Your fish and chicken hit the fryer when you order.</p></div>
+      <div class="f rv"><div class="num">01</div><h3>Fried to order</h3><p>Nothing sits under a heat lamp. Your whiting and chicken hit the fryer when you order.</p></div>
       <div class="f rv"><div class="num">02</div><h3>Real soul sides</h3><p>Creamy mac & cheese, smoked greens, candied sweet potatoes and fresh cornbread.</p></div>
       <div class="f rv"><div class="num">03</div><h3>Made with love</h3><p>Family recipes, generous plates and a kitchen that treats every order like Sunday dinner.</p></div>
     </div>
@@ -335,10 +342,22 @@ dialog::backdrop{background:rgba(0,0,0,.65);backdrop-filter:blur(4px)}
     <div class="cat rv"><h3>Signature dinners</h3><span class="bub">Comes with cornbread</span></div>
     <div class="dinners" id="dinners"></div>
 
+    <div class="tw rv">
+      <div class="tw-l">
+        <span class="badge new">New on the menu</span>
+        <h4>Turkey wings</h4>
+        <p>Big, tender turkey wings, slow cooked until they fall off the bone. Served with your choice of sides and cornbread.</p>
+      </div>
+      <div class="tw-r">
+        <span class="price">Ask</span>
+        <button class="add" id="twBtn" type="button">Text to order</button>
+      </div>
+    </div>
+
     <div class="cat rv"><h3>Combos</h3></div>
     <div class="panels">
       <div class="panel has-img rv"><div class="ph"><img src="images/wings.jpg" alt="Crispy fried wings"></div><h4>Wings</h4><div id="wings"></div></div>
-      <div class="panel has-img rv"><div class="ph"><img src="images/fish-dinner.jpg" alt="Fried fish" style="object-position:center 60%"></div><h4>Fish</h4><div id="fishc"></div></div>
+      <div class="panel has-img rv"><div class="ph"><img src="images/fish-fries.jpg" alt="Fried whiting and fries" style="object-position:center 55%"></div><h4>Whiting</h4><div id="fishc"></div></div>
     </div>
 
     <div class="cat rv"><h3>Sides & drinks</h3></div>
@@ -363,7 +382,7 @@ dialog::backdrop{background:rgba(0,0,0,.65);backdrop-filter:blur(4px)}
       <a class="btn purple" href="#" id="caterBtn">Request a catering quote</a>
     </div>
     <ul class="rv">
-      <li><span>01</span>Half and full pans of fish, chicken or wings</li>
+      <li><span>01</span>Half and full pans of whiting, chicken, wings or turkey wings</li>
       <li><span>02</span>Mac & cheese, smoked greens and sweet potato trays</li>
       <li><span>03</span>Cornbread by the dozen</li>
       <li><span>04</span>Sweet tea and lemonade by the gallon</li>
@@ -423,13 +442,13 @@ dialog::backdrop{background:rgba(0,0,0,.65);backdrop-filter:blur(4px)}
 /* ===== Number that receives text orders (digits only) ===== */
 const KITCHEN_PHONE = "2024591699";
 
-const IMG = {fish:"images/fish-dinner.jpg", chicken:"images/chicken-dinner.jpg"};
+const IMG = {fish:"images/whiting.jpg", chicken:"images/chicken-dinner.jpg"};
 const SIDES = ["Mac & cheese","Smoked greens","French fries","Sweet potatoes"];
 const MENU = {
   dinners:[
-    {id:"fish3",name:"Fish dinner",desc:"3 pieces of golden fried fish, 2 sides and cornbread.",price:22,img:["fish"],pick:2,badge:"Fan favorite"},
+    {id:"fish3",name:"Whiting dinner",desc:"3 pieces of golden fried whiting, 2 sides and cornbread.",price:22,img:["fish"],pick:2,badge:"Fan favorite"},
     {id:"chk5",name:"Chicken dinner",desc:"5 pieces of crispy fried chicken, 2 sides and cornbread.",price:20,img:["chicken"],pick:2},
-    {id:"combo",name:"Fish & chicken",desc:"2 pieces of fish, 4 pieces of chicken, 1 side and cornbread.",price:25,img:["fish","chicken"],pick:1,badge:"Best of both"}
+    {id:"combo",name:"Whiting & chicken",desc:"2 pieces of whiting, 4 pieces of chicken, 1 side and cornbread.",price:25,img:["fish","chicken"],pick:1,badge:"Best of both"}
   ],
   wings:[
     {id:"w5",name:"5 pc wings & fries",price:15},
@@ -437,8 +456,8 @@ const MENU = {
     {id:"w20",name:"20 pc wings",note:"No fries or sides",price:30}
   ],
   fishc:[
-    {id:"f2",name:"2 pc fish & fries",price:17},
-    {id:"f4",name:"4 pc fish & fries",price:21}
+    {id:"f2",name:"2 pc whiting & fries",price:17},
+    {id:"f4",name:"4 pc whiting & fries",price:21}
   ],
   sides:[
     {id:"cb",name:"Cornbread",price:4},{id:"mac",name:"Mac & cheese",price:6},{id:"grn",name:"Smoked greens",price:6},
@@ -455,7 +474,7 @@ try{cart=JSON.parse(localStorage.getItem("aik-cart3")||"[]")||[]}catch(e){cart=[
 const save=()=>{try{localStorage.setItem("aik-cart3",JSON.stringify(cart))}catch(e){}};
 
 /* Marquee */
-const words=["Fried to order","Smoked greens","Mac & cheese","Golden fish","Crispy wings","Fresh cornbread","Sweet tea","Northeast DC"];
+const words=["Fried to order","Smoked greens","Mac & cheese","Fried whiting","Turkey wings","Crispy wings","Fresh cornbread","Sweet tea","Northeast DC"];
 $("#marq").innerHTML=[...words,...words,...words,...words].map(w=>`<span>${w}</span>`).join("");
 
 /* Menu render */
@@ -532,6 +551,7 @@ $("#copyOrder").addEventListener("click",async()=>{
   if(!cart.length){toast("Add something to your order first");return}
   try{await navigator.clipboard.writeText(orderText());toast("Order copied")}catch(e){prompt("Copy your order:",orderText())}
 });
+$("#twBtn").addEventListener("click",()=>{location.href=`sms:${KITCHEN_PHONE}?&body=${encodeURIComponent("Hi! I'd like to order turkey wings. What's the price today?")}`});
 $("#caterBtn").addEventListener("click",e=>{
   e.preventDefault();
   location.href=`sms:${KITCHEN_PHONE}?&body=${encodeURIComponent("Hi! I'd like a catering quote for an event on ___ for about ___ people.")}`;

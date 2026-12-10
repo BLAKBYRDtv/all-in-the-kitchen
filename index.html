@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>All In The Kitchen | Whiting, Chicken & Turkey Wings | Northeast DC</title>
 <meta name="description" content="Golden fried fish, chicken and wing dinners with real soul food sides. Made fresh, served hot. Pickup at 2000 5th St NE, Washington, DC.">
-<meta name="theme-color" content="#0B0B0B">
+<meta name="theme-color" content="#FBF5EC">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="restaurant">
 <meta property="og:title" content="All In The Kitchen | Whiting, Chicken & Turkey Wings">
@@ -269,6 +269,79 @@ dialog::backdrop{background:rgba(0,0,0,.65);backdrop-filter:blur(4px)}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .rv{opacity:1;transform:none}
 }
+
+/* ================= LIGHT THEME ================= */
+:root{--cream:#FBF5EC;--cream2:#F4EADB;--text:#1B1519;--muted:#6A5F6E;--line:rgba(27,21,25,.1);--card:#FFFFFF;--price:#5B2A86;color-scheme:light}
+body{background:var(--cream);color:var(--text)}
+body::before{opacity:.035}
+.eyebrow{color:var(--green)}
+/* header stays black */
+.bar,.bar.solid{background:rgba(12,10,12,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:#fff}
+/* hero */
+.hero{background:radial-gradient(ellipse at 75% 35%,#FFF8EE 0%,var(--cream) 45%,var(--cream2) 100%)}
+.glow.a{background:rgba(138,79,196,.22)}.glow.b{background:rgba(108,203,67,.22)}.glow.c{background:rgba(244,182,63,.35)}
+.hero h1 .l1{color:var(--text)}
+.hero h1 .l2{background:linear-gradient(180deg,#5DB83A 0%,var(--green) 55%,#2c6418 100%);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 8px 18px rgba(74,154,44,.25))}
+.love i{color:var(--purple)}
+.lead b{color:var(--text)}
+.btn.outline{border-color:var(--text);color:var(--text);background:transparent}.btn.outline:hover{background:var(--text);color:#fff;border-color:var(--text)}
+.chip{background:#fff;color:var(--text);border-color:var(--line);box-shadow:0 4px 12px rgba(60,30,10,.06)}
+.plate .disc{box-shadow:0 40px 60px rgba(90,50,20,.28),0 0 0 1px rgba(0,0,0,.05) inset,0 -14px 30px rgba(0,0,0,.08) inset}
+.plate .food{box-shadow:0 14px 28px rgba(60,30,10,.25)}
+.ring text{fill:var(--purple)}
+.steam i{background:radial-gradient(closest-side,rgba(255,255,255,.9),rgba(255,255,255,0))}
+.tagf{background:rgba(255,255,255,.92);border-color:rgba(0,0,0,.06);box-shadow:0 18px 36px rgba(60,30,10,.16);color:var(--text)}
+.tagf.t1 b{color:var(--purple)}
+.tagf.t2{background:var(--purple);color:#fff}
+/* why */
+.why .f{background:#fff;box-shadow:0 10px 30px rgba(60,30,10,.06)}
+.why .f .num{-webkit-text-stroke:1.5px rgba(91,42,134,.45)}
+.why .f::after{background:radial-gradient(closest-side,rgba(108,203,67,.22),transparent)}
+/* menu */
+.menu{background:linear-gradient(180deg,var(--cream) 0%,var(--cream2) 100%)}
+.cat .bub{color:#2a1a00}
+.dcard{background:#fff;box-shadow:0 16px 40px rgba(60,30,10,.08)}
+.dcard:hover{box-shadow:0 34px 70px rgba(60,30,10,.18),0 0 0 2px rgba(91,42,134,.35)}
+.dcard .pl .disc{background:radial-gradient(circle at 35% 30%,#fff,#f1ece4 50%,#d8cfc3);box-shadow:0 24px 40px rgba(90,50,20,.25)}
+.dcard .pl .food{box-shadow:0 8px 18px rgba(60,30,10,.22)}
+.price{color:var(--price)}
+.add{background:var(--text);color:#fff}
+.add:hover{background:var(--green);color:#fff}
+.panel{box-shadow:0 12px 32px rgba(60,30,10,.06)}
+.panel .ph::after{background:linear-gradient(180deg,rgba(255,255,255,0) 35%,#fff)}
+.panel h4,.dlg legend{color:var(--green)}
+.drinkrow button{background:var(--cream)}
+.drinkrow button b{color:var(--price)}
+.drinkrow button:hover{background:#f0f8ea}
+.tw{background:radial-gradient(circle at 90% 20%,rgba(244,182,63,.35),transparent 50%),linear-gradient(120deg,#5B2A86,#3a1a57 75%);border:0;color:#fff;box-shadow:0 20px 50px rgba(91,42,134,.3)}
+.tw p{color:#eadcf7}
+.tw .price{color:var(--gold)}
+.tw .add{background:#fff;color:#000}
+/* band stays dark */
+.band{color:#fff}
+/* catering + visit */
+.cater li{box-shadow:0 6px 18px rgba(60,30,10,.05)}
+.cater li span{color:var(--purple)}
+.events span{background:#fff;color:var(--text)}
+.visit{background:var(--cream)}
+.info .cell{box-shadow:0 6px 18px rgba(60,30,10,.05)}
+.info .cell a:hover{color:var(--green)}
+.map{background:#eee}
+.map iframe{filter:none}
+/* footer dark */
+footer{background:#0E0B0E;color:#fff;border-top:0}
+footer .big{-webkit-text-stroke:1.5px rgba(255,255,255,.2)}
+/* cart + dialogs */
+.drawer{background:#fff;color:var(--text)}
+.dhead{background:#0E0B0E;color:#fff}
+.total span:last-child{color:var(--price)}
+.qty button{background:#fff;color:var(--text)}
+.dfoot input{background:var(--cream);color:var(--text)}
+.btn.ghost{color:var(--text)}
+dialog{background:#fff;color:var(--text)}
+.opts input:checked+span{color:#fff}
+.mbar button{box-shadow:0 14px 30px rgba(60,30,10,.3)}
+.toast{background:#0E0B0E;color:#fff}
 </style>
 </head>
 <body>

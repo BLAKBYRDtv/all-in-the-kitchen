@@ -345,14 +345,26 @@ dialog{background:#fff;color:var(--text)}
 .mbar button{box-shadow:0 14px 30px rgba(60,30,10,.3)}
 .toast{background:#0E0B0E;color:#fff}
 </style>
+<style id="a11y">
+/* Accessibility layer (WCAG 2.1 AA): same kitchen green, one shade deeper behind white button text */
+.btn.primary,.cartbtn{background:#3F8526}
+.btn.primary:hover,.cartbtn:hover{background:#346E1F}
+footer .tri .p{color:#A57AD6}
+.a11y-note{margin:14px 0 0;font-size:.9rem;color:#d8d4dc;max-width:60ch}.a11y-note a{color:#fff;text-decoration:underline}
+iframe:focus-visible{outline:3px solid #6CCB43;outline-offset:3px}
+.sr{position:absolute !important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:1000;background:#3F8526;color:#fff;padding:10px 16px;border-radius:8px;font-weight:700;text-decoration:none}
+.skip-link:focus{top:12px}
+</style>
 </head>
 <body>
+<a class="skip-link" href="#top">Skip to content</a>
 
 <header class="bar" id="bar">
   <div class="wrap">
     <a class="brand" href="#top">All In The <em>Kitchen</em></a>
     <nav class="nav" aria-label="Main"><a href="#menu">Menu</a><a href="#catering">Catering</a><a href="#visit">Find us</a></nav>
-    <button class="cartbtn" id="openCart" aria-label="Open your order">Order <span class="n" id="count">0</span></button>
+    <button class="cartbtn" id="openCart">Order <span class="sr">— open your order, items:</span> <span class="n" id="count">0</span></button>
   </div>
 </header>
 
@@ -486,16 +498,17 @@ dialog{background:#fff;color:var(--text)}
 
 <footer>
   <div class="wrap">
-    <p class="big">All In The Kitchen</p>
+    <p class="big" aria-hidden="true">All In The Kitchen</p>
     <p class="tri">Great food. <span class="g">Great people.</span> <span class="p">Great vibes.</span></p>
     <small>© <span id="yr"></span> All In The Kitchen · 2000 5th St NE, Washington, DC · Prices subject to change.</small>
+    <p class="a11y-note" id="accessibility"><b>Accessibility:</b> we want everyone to be able to order. If anything on this site is hard to use, call or text <a href="tel:+12024591699">202-459-1699</a> and we'll take your order directly.</p>
   </div>
 </footer>
 
 <div class="mbar" id="mbar"><button id="mbarBtn"><span>View order · <span id="mcount">0</span></span><span id="mtotal">$0.00</span></button></div>
 
 <div class="scrim" id="scrim"></div>
-<aside class="drawer" id="drawer" aria-label="Your order" aria-hidden="true">
+<aside class="drawer" id="drawer" aria-label="Your order" aria-hidden="true" inert>
   <div class="dhead"><h3>Your order</h3><button class="x" id="closeCart" aria-label="Close">✕</button></div>
   <div class="lines" id="lines"></div>
   <div class="dfoot">
@@ -632,7 +645,7 @@ $("#caterBtn").addEventListener("click",e=>{
   location.href=`sms:${KITCHEN_PHONE}?&body=${encodeURIComponent("Hi! I'd like a catering quote for an event on ___ for about ___ people.")}`;
 });
 const drawer=$("#drawer"),scrim=$("#scrim");
-function setCart(on){drawer.classList.toggle("on",on);scrim.classList.toggle("on",on);drawer.setAttribute("aria-hidden",!on);if(on)$("#closeCart").focus()}
+function setCart(on){drawer.classList.toggle("on",on);scrim.classList.toggle("on",on);drawer.setAttribute("aria-hidden",!on);drawer.inert=!on;if(on)$("#closeCart").focus()}
 $("#openCart").onclick=()=>setCart(true);$("#mbarBtn").onclick=()=>setCart(true);
 $("#closeCart").onclick=()=>setCart(false);scrim.onclick=()=>setCart(false);
 document.addEventListener("keydown",e=>{if(e.key==="Escape")setCart(false)});
